@@ -8,8 +8,8 @@ The goal is to show how the same functionality can be achieved with both methods
 
 This repository contains two distinct implementations:
 
-1.  **`langchain-implementation.ts`**: A RAG agent built using the LangChain.js library. It showcases the "black box" approach, where library-specific abstractions handle the core logic.
-2.  **`vanilla-fetch-implementation.ts`**: The same RAG agent built from scratch using only the `fetch` API for all interactions with the OpenAI API. This demonstrates a transparent, dependency-free approach.
+1.  **Langchain implementation (`index.ts`)**: A RAG agent built using the LangChain.js library. It showcases the "black box" approach, where library-specific abstractions handle the core logic.
+2.  **Vanilla `fetch()` implementation (`app.ts`)**: The same RAG agent built from scratch using only the `fetch` API for all interactions with the OpenAI API. This demonstrates a transparent, dependency-free approach.
 
 ## Prerequisites
 
